@@ -1,0 +1,1 @@
+# ing-turkce-k-sa-soru-cevap
